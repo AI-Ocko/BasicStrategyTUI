@@ -1,0 +1,3 @@
+BasedOnStyle: LLVM
+# Never split long string literals (keeps ASCII art / UI text intact)
+BreakStringLiterals: false

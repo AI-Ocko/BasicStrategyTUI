@@ -15,7 +15,8 @@ Action HardTotalsH17[10][10] = {
     /* 14 */ {H, S, S, S, S, S, H, H, H, H},
     /* 15 */ {H, S, S, S, S, S, H, H, H, H},
     /* 16 */ {H, S, S, S, S, S, H, H, H, H},
-    /* 17 */ {S, S, S, S, S, S, S, S, S, S}};
+    /* 17 */ {S, S, S, S, S, S, S, S, S, S},
+};
 
 Action HardTotalsS17[10][10] = {
     /*  8 */ {H, H, H, H, H, H, H, H, H, H},
@@ -27,7 +28,8 @@ Action HardTotalsS17[10][10] = {
     /* 14 */ {H, S, S, S, S, S, H, H, H, H},
     /* 15 */ {H, S, S, S, S, S, H, H, H, H},
     /* 16 */ {H, S, S, S, S, S, H, H, H, H},
-    /* 17 */ {S, S, S, S, S, S, S, S, S, S}};
+    /* 17 */ {S, S, S, S, S, S, S, S, S, S},
+};
 
 static const char *hardTotalActions[] = {
     "Hit",
